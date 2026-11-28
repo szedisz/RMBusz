@@ -1,6 +1,6 @@
-# RMBUSZ — személyszállítás
+# RMBUSZ — RM, Rehák Miklós (Miki)
 
-Angular 20 + Angular Material 20 alapú, magyar nyelvű, mobilbarát bemutatkozó oldal.
+Miki személyszállítási szolgáltatásai. Angular 20 + Angular Material 20 alapú, magyar nyelvű, mobilbarát bemutatkozó oldal.
 
 ## Fejlesztés
 
@@ -9,7 +9,7 @@ Angular 20 + Angular Material 20 alapú, magyar nyelvű, mobilbarát bemutatkoz�
 - `npm start`
 - `npm run build`
 
-A production kimenet a `dist/rmbusz/browser` könyvtárban jön létre.
+A fejlesztői oldal alapértelmezett címe: http://localhost:4200. A production kimenet a `dist/rmbusz/browser` könyvtárban jön létre.
 
 ## ATW feltöltés
 
