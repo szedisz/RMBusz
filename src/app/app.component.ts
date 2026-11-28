@@ -17,9 +17,9 @@ import { MatIconModule } from '@angular/material/icon';
     <main id="top">
       <section class="hero">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> Kényelmesen. Pontosan. Együtt.</div>
-          <h1>Az út is<br>az élmény<br><span>része.</span></h1>
-          <p class="hero-lead">Különjáratos személyszállítás, odafigyeléssel. Legyen szó csapatépítőről, kirándulásról vagy egy fontos napról — mi visszük az élményt.</p>
+          <div class="eyebrow"><span class="eyebrow-line"></span> KÉT BUSSZAL · SZEMÉLYES EGYEZTETÉSSEL</div>
+          <h1>Ön mondja,<br>hová induljunk.<br><span>Mi visszük.</span></h1>
+          <p class="hero-lead">Különjáratos személyszállítás két busszal — kirándulásra, céges programra és egyedi utakra. Egyeztessünk az indulásról, az útvonalról és a társaságról.</p>
           <div class="hero-actions"><a mat-flat-button class="primary-cta" href="#kapcsolat">Meséljen az útjáról <mat-icon>arrow_forward</mat-icon></a><a class="text-cta" href="#szolgaltatasok">Ismerje meg szolgáltatásainkat <mat-icon>south</mat-icon></a></div>
           <div class="hero-trust"><div class="avatar-stack"><span>✓</span><span>✓</span><span>✓</span></div><div><strong>Jó kezekben az út.</strong><small>Személyes figyelem, az első hívástól.</small></div><span class="trust-star">✳</span></div>
         </div>
