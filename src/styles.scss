@@ -1,7 +1,7 @@
 @use '@angular/material' as mat;
 
-html { color-scheme: light; @include mat.theme((color: (primary: mat.$azure-palette, tertiary: mat.$orange-palette), typography: 'DM Sans', density: 0)); scroll-behavior: smooth; }
-:root { --ink:#19322d; --forest:#203c35; --mint:#c8e3d1; --lime:#c1d590; --paper:#f5f6f2; --muted:#67756f; --line:#dce2dc; --white:#fff; }
+html { color-scheme: light; @include mat.theme((color: (primary: mat.$azure-palette, tertiary: mat.$blue-palette), typography: 'DM Sans', density: 0)); scroll-behavior: smooth; }
+:root { --ink:#263746; --forest:#4f6579; --mint:#dce8f2; --lime:#c3d9eb; --paper:#f4f6f8; --muted:#647587; --line:#d7dfe7; --white:#fff; }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--paper); color:var(--ink); font-family:'DM Sans',sans-serif; -webkit-font-smoothing:antialiased; }
 a { color:inherit; text-decoration:none; }
@@ -88,3 +88,58 @@ button,.mat-mdc-button,.mat-mdc-unelevated-button { font-family:inherit!importan
   .footer-links a { font-size: 10px; }
   .copyright { font-size: 9px; }
 }
+
+/* Silver and pale-blue palette */
+.announcement { color: #edf3f8; }
+.announcement a { color: #c3d9eb; background-color: transparent; }
+.pulse, .live-dot { box-shadow: 0 0 0 3px #c3d9eb45; }
+.brand-mark { color: #f4f7fa; background: #4f6579; }
+.brand-name > span { color: #86a9c9; }
+.brand-name small, .hero-trust small, .floating-note small { color: #708294; }
+.desktop-nav a, .footer-links a { color: #536577; }
+.desktop-nav a:hover, .footer-links a:hover { color: #7397b8; }
+.eyebrow { color: #6e8091; }
+.eyebrow-line { background: #91aec8; }
+.hero h1 span, .section-heading h2 span, .fleet h2 span, .promise h2 span { color: #85a9ca; }
+.hero-lead, .text-cta { color: #586b7d; }
+.avatar-stack span { background: #d2dce5; color: #3d5368; }
+.avatar-stack span:nth-child(2) { background: #e5e9ee; }
+.avatar-stack span:nth-child(3) { background: #bed4e8; }
+.trust-star, .metric > strong span, .metric mat-icon, .metric-link mat-icon { color: #83a7c8; }
+.hero-visual { background: #b5c2ce; }
+.image-shade { background: linear-gradient(180deg, #17243118 20%, #1724310a 43%, #172431a8 100%); }
+.fleet-photo:after { background: linear-gradient(0deg, #172431a8, transparent); }
+.visual-top { background: #354b61e0; }
+.visual-caption span:last-child { color: #e1ebf4; }
+.note-icon { background: #e5eef6; color: #6888a7; }
+.note-arrow { color: #7f9fbd; }
+.hero-side-label { color: #748596; }
+.hero-side-label span { color: #91aec8; }
+.metric-intro, .metric > span { color: #637486; }
+.metric-link { color: #4d6175; }
+.service-card, .card-trips { background: #e4eaf0; }
+.card-events { background: #e9edf2; }
+.card-team { background: #dfe9f1; }
+.card-number, .service-bottom small { color: #65788a; }
+.service-icon, .service-bottom > mat-icon { color: #7799b8; }
+.service-card:hover { box-shadow: 0 13px 28px #263d5318; }
+.fleet { background: #e5eaf0; }
+.fleet-copy > p { color: #5e7183; }
+.fleet-badge { background: #f5f7f9ed; }
+.fleet-badge mat-icon { color: #7698b7; }
+.fleet-badge span { color: #6c7d8d; }
+.promise-copy > p { color: #5e7183; }
+.promise-points span { color: #779bbd; }
+.promise-spark { color: #dce7f0; }
+.owner-initials { background: #4f6579; }
+.owner-signature small { color: #697d8e; }
+.contact h2 span { color: #c3d9eb; }
+.contact .eyebrow { color: #d5e2ed; }
+.contact-copy > p { color: #d8e3ec; }
+.contact-action > span { color: #e0eaf2; }
+.contact-action > small { color: #bfd1e0; }
+.contact-mark { color: #c3d9eb; }
+.light-cta { background: #c3d9eb !important; color: #263746 !important; }
+.footer-note { color: #748596; }
+.copyright { color: #778695; }
+.copyright span { color: #9db6cc; }
