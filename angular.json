@@ -1,0 +1,38 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "newProjectRoot": "projects",
+  "projects": {
+    "rmbusz": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "outputPath": "dist/rmbusz",
+            "index": "src/index.html",
+            "browser": "src/main.ts",
+            "polyfills": ["zone.js"],
+            "tsConfig": "tsconfig.app.json",
+            "inlineStyleLanguage": "scss",
+            "assets": [{"glob":"**/*","input":"public"}],
+            "styles": ["src/styles.scss"],
+            "scripts": []
+          },
+          "configurations": {
+            "production": {"budgets":[{"type":"initial","maximumWarning":"700kB","maximumError":"1MB"},{"type":"anyComponentStyle","maximumWarning":"8kB","maximumError":"12kB"}],"outputHashing":"all"},
+            "development": {"optimization":false,"extractLicenses":false,"sourceMap":true}
+          },
+          "defaultConfiguration":"production"
+        },
+        "serve": {"builder":"@angular/build:dev-server","configurations":{"production":{"buildTarget":"rmbusz:build:production"},"development":{"buildTarget":"rmbusz:build:development"}},"defaultConfiguration":"development"}
+      }
+    }
+  },
+  "cli": {
+    "analytics": "5a29eae3-3a06-4993-a521-3cf5af66743f"
+  }
+}
